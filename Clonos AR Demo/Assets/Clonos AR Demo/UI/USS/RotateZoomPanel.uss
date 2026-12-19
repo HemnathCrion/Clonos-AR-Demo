@@ -1,0 +1,15 @@
+.segmented { flex-direction: row; background-color: rgba(0, 0, 0, 0.35); border-radius: 10px; margin-right: 6px; }
+.segment { width: 66px; height: 30px; border-radius: 9px; font-size: 12px; }
+.segment.active { background-color: var(--cyan); color: rgb(4, 24, 36); -unity-font-style: bold; }
+.round { width: 40px; }
+.slider-column { flex-grow: 1; flex-shrink: 1; margin: 0 8px; align-items: stretch; }
+.value-slider { margin: 0; height: 28px; }
+.value-slider .unity-base-slider__tracker { height: 4px; margin-top: -2px; border-width: 0; border-radius: 2px; background-color: rgba(190, 215, 230, 0.35); }
+.value-slider .unity-base-slider__dragger { width: 18px; height: 18px; margin-top: -9px; border-radius: 9px; border-width: 0; background-color: white; }
+.value-slider .unity-base-slider__dragger-border { display: none; }
+.slider-fill { position: absolute; left: 0; top: 0; bottom: 0; background-color: var(--cyan); border-radius: 2px; }
+.value-label { font-size: 12px; -unity-text-align: middle-center; }
+.divider { width: 1px; height: 32px; background-color: var(--cyan-dim); margin: 0 8px; }
+.reset-value { flex-direction: row; font-size: 12px; }
+.reset-value .icon { width: 16px; height: 16px; margin-right: 4px; }
+.controls.locked { opacity: 0.4; }

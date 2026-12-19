@@ -1,0 +1,38 @@
+:root {
+    --navy: rgba(8, 22, 36, 0.93);
+    --navy-solid: rgba(8, 24, 40, 0.985);
+    --cyan: rgb(30, 222, 240);
+    --cyan-dim: rgba(60, 200, 225, 0.38);
+    --cyan-tint: rgba(30, 222, 240, 0.18);
+    --text: rgb(236, 246, 252);
+    --muted: rgb(160, 188, 206);
+    --green: rgb(140, 240, 40);
+    --yellow: rgb(255, 205, 60);
+    --red: rgb(255, 82, 82);
+    --radius: 12px;
+}
+.layer { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.hidden { display: none; }
+.row { flex-direction: row; align-items: center; justify-content: space-between; }
+.panel { background-color: var(--navy); border-width: 1px; border-color: var(--cyan-dim); border-radius: var(--radius); }
+Label { color: var(--text); margin: 0; padding: 0; -unity-font-style: normal; }
+Button { margin: 0; padding: 0; background-color: rgba(0, 0, 0, 0); border-width: 0; color: var(--text); }
+.icon { width: 22px; height: 22px; color: var(--text); flex-shrink: 0; }
+.button { background-color: rgba(255, 255, 255, 0.06); border-width: 1px; border-color: var(--cyan-dim); border-radius: 10px;
+          min-height: 40px; min-width: 40px; padding: 4px 10px; font-size: 13px; align-items: center; justify-content: center; }
+.button:active { background-color: var(--cyan-tint); border-color: var(--cyan); }
+.button:disabled { opacity: 0.35; }
+.button.primary { border-color: var(--cyan); background-color: var(--cyan-tint); flex-grow: 1; margin-right: 8px; }
+.button.warning { border-color: rgba(255, 180, 90, 0.6); }
+.header { flex-direction: row; align-items: center; margin-bottom: 6px; }
+.header-icon { margin-right: 8px; }
+.header-title { font-size: 14px; -unity-font-style: bold; flex-grow: 1; }
+.collapse { width: 32px; height: 32px; align-items: center; justify-content: center; border-radius: 8px; }
+.collapse:active { background-color: var(--cyan-tint); }
+.muted { color: var(--muted); font-size: 12px; white-space: normal; }
+.dot { width: 9px; height: 9px; border-radius: 5px; background-color: var(--green); margin-right: 6px; flex-shrink: 0; }
+.labels-toggle .unity-toggle__text { color: var(--text); font-size: 12px; margin-left: 6px; }
+.labels-toggle .unity-toggle__checkmark { background-color: rgba(255, 255, 255, 0.12); border-width: 1px; border-color: var(--cyan-dim);
+          border-radius: 4px; width: 18px; height: 18px; }
+.labels-toggle:checked .unity-toggle__checkmark { background-color: var(--cyan); -unity-background-image-tint-color: rgb(5, 25, 40); }
+.covered { display: none; }

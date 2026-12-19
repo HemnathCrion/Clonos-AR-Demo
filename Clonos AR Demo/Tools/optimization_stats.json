@@ -1,0 +1,61 @@
+{
+ "source": {
+  "objects": 23848,
+  "meshes": 23848,
+  "triangles": 11868634,
+  "vertices": 6733936,
+  "materials": 170
+ },
+ "removed": {
+  "strays": [
+   "Default_984_001",
+   "Default_853_002",
+   "pipe1R_CPY_008_003",
+   "Default_2293_004",
+   "pipe1R_CPY_027_003",
+   "pipe1R_CPY_036_003",
+   "Default_2278_002",
+   "Default_844_002",
+   "Cylinder_074_003",
+   "Default_849_003",
+   "Default_917_002",
+   "pipe1R_CPY_019_003",
+   "Default_2270_002",
+   "Material1765_005_002",
+   "Default_997_003",
+   "Support1R_002_002",
+   "Default_2294_004",
+   "Default_2330_003",
+   "Default_2331_003",
+   "pipe1R_CPY_025_002",
+   "SPH_Light_02_O",
+   "pipe1R_CPY_005_003"
+  ],
+  "duplicate_objects": 2316,
+  "duplicate_vertices": 1820337
+ },
+ "after_cleanup_triangles": 7296207,
+ "size_m": [
+  659.717448140708,
+  595.8393738525949,
+  51.81025520876983
+ ],
+ "lods": [
+  {
+   "triangles": 585971,
+   "vertices": 439623,
+   "meshes": 58
+  },
+  {
+   "triangles": 387093,
+   "vertices": 288586,
+   "meshes": 58
+  },
+  {
+   "triangles": 282172,
+   "vertices": 182140,
+   "meshes": 57
+  }
+ ],
+ "fbx_mb": 43.890956
+}

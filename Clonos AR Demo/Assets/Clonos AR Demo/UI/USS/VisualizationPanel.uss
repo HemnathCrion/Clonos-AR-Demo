@@ -1,0 +1,7 @@
+.mode-button { flex-grow: 1; flex-basis: 0; height: 48px; margin: 0 3px; align-items: center; justify-content: center;
+               border-width: 1px; border-color: var(--cyan-dim); border-radius: 10px; background-color: rgba(255, 255, 255, 0.04); }
+.mode-label { font-size: 11px; margin-top: 2px; }
+.mode-button:active { background-color: var(--cyan-tint); }
+.mode-button.active { border-color: var(--cyan); border-width: 2px; background-color: var(--cyan-tint); }
+.mode-button.active .icon { color: var(--cyan); }
+.header .labels-toggle { margin: 0 6px 0 0; }

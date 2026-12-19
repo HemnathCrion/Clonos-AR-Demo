@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Template name="PlacementInstruction" src="PlacementInstruction.uxml" />
+    <ui:Template name="TopBar" src="TopBar.uxml" />
+    <ui:Template name="RightSidebar" src="RightSidebar.uxml" />
+    <ui:Template name="BottomBar" src="BottomBar.uxml" />
+    <ui:Template name="WorldAssetDetails" src="WorldAssetDetails.uxml" />
+    <ui:Template name="SettingsPanel" src="SettingsPanel.uxml" />
+    <ui:VisualElement name="main-container" class="layer" picking-mode="Ignore">
+        <ui:VisualElement name="label-layer" class="layer" picking-mode="Ignore" />
+        <ui:Instance template="PlacementInstruction" class="layer" />
+        <ui:VisualElement name="safe-area" class="layer" picking-mode="Ignore">
+            <ui:Instance template="RightSidebar" class="layer" />
+            <ui:Instance template="TopBar" class="layer" />
+            <ui:Instance template="BottomBar" class="layer" />
+            <ui:Instance template="SettingsPanel" class="layer" />
+        </ui:VisualElement>
+        <ui:Instance template="WorldAssetDetails" class="layer" />
+    </ui:VisualElement>
+</ui:UXML>

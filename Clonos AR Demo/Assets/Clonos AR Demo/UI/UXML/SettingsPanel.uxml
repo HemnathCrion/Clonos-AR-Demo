@@ -1,0 +1,14 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Style src="../USS/BottomBar.uss" />
+    <ui:VisualElement name="settings-panel" class="panel settings hidden">
+        <ui:VisualElement class="header">
+            <ui:Label text="Settings" class="header-title" />
+            <ui:Button name="settings-close-button" class="collapse"><c:ClonosIcon icon="close" /></ui:Button>
+        </ui:VisualElement>
+        <ui:Toggle name="settings-labels-toggle" text="Show asset labels" value="true" class="labels-toggle" />
+        <ui:Toggle name="settings-interact-toggle" text="Allow asset selection" value="true" class="labels-toggle" />
+        <ui:Label text="Tank levels, temperature and pressure are SIMULATED. No live plant data is connected." class="muted" />
+        <ui:Button name="settings-replace-button" text="Reset placement" class="button warning" />
+    </ui:VisualElement>
+</ui:UXML>

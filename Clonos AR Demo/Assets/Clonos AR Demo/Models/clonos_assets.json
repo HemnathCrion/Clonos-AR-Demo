@@ -1,0 +1,244 @@
+{
+ "assets": [
+  {
+   "node": "Asset_Air_Compressor_Shed_O",
+   "tag": "Air_Compressor_Shed_O",
+   "type": "Building",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Calibration_Tower_Shed",
+   "tag": "Calibration_Tower_Shed",
+   "type": "Building",
+   "parts": 1
+  },
+  {
+   "node": "Asset_CapacityFuelTank_FWPH",
+   "tag": "CapacityFuelTank_FWPH",
+   "type": "Vessel",
+   "parts": 1
+  },
+  {
+   "node": "Asset_CapacityFuelTank_FWPH_1",
+   "tag": "CapacityFuelTank_FWPH_1",
+   "type": "Vessel",
+   "parts": 1
+  },
+  {
+   "node": "Asset_CapacityFuelTank_FWPH_2",
+   "tag": "CapacityFuelTank_FWPH_2",
+   "type": "Vessel",
+   "parts": 1
+  },
+  {
+   "node": "Asset_CapacityFuelTank_FWPH_3",
+   "tag": "CapacityFuelTank_FWPH_3",
+   "type": "Vessel",
+   "parts": 1
+  },
+  {
+   "node": "Asset_CapacityFuelTank_FWPH_4",
+   "tag": "CapacityFuelTank_FWPH_4",
+   "type": "Vessel",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Engine_05_1",
+   "tag": "Engine_05_1",
+   "type": "Pump",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Engine_05_2",
+   "tag": "Engine_05_2",
+   "type": "Pump",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Engine_05_3",
+   "tag": "Engine_05_3",
+   "type": "Pump",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Engine_05_4",
+   "tag": "Engine_05_4",
+   "type": "Pump",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Engine_05_5",
+   "tag": "Engine_05_5",
+   "type": "Pump",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Fire_Water_Tank_1",
+   "tag": "Fire_Water_Tank_1",
+   "type": "Tank",
+   "parts": 3
+  },
+  {
+   "node": "Asset_Fire_Water_Tank_2",
+   "tag": "Fire_Water_Tank_2",
+   "type": "Tank",
+   "parts": 3
+  },
+  {
+   "node": "Asset_Fire_Water_Tank_3",
+   "tag": "Fire_Water_Tank_3",
+   "type": "Tank",
+   "parts": 3
+  },
+  {
+   "node": "Asset_Fire_Water_Tank_4",
+   "tag": "Fire_Water_Tank_4",
+   "type": "Tank",
+   "parts": 3
+  },
+  {
+   "node": "Asset_Full_Tank_12",
+   "tag": "Full_Tank_12",
+   "type": "Tank",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Full_Tank_13",
+   "tag": "Full_Tank_13",
+   "type": "Tank",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Motor_01_1",
+   "tag": "Motor_01_1",
+   "type": "Pump",
+   "parts": 1
+  },
+  {
+   "node": "Asset_New_MLDB_Panel",
+   "tag": "New_MLDB_Panel",
+   "type": "Electrical",
+   "parts": 1
+  },
+  {
+   "node": "Asset_New_PMCC_Panel",
+   "tag": "New_PMCC_Panel",
+   "type": "Electrical",
+   "parts": 1
+  },
+  {
+   "node": "Asset_PDB__Power_Distribution_Board_",
+   "tag": "PDB__Power_Distribution_Board_",
+   "type": "Electrical",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Plant",
+   "tag": "Plant",
+   "type": "Building",
+   "parts": 1
+  },
+  {
+   "node": "Asset_SPH_RSR",
+   "tag": "SPH_RSR",
+   "type": "Tank",
+   "parts": 1
+  },
+  {
+   "node": "Asset_T01_O",
+   "tag": "T01_O",
+   "type": "Tank",
+   "parts": 9
+  },
+  {
+   "node": "Asset_T01_O_003",
+   "tag": "T01_O_003",
+   "type": "Tank",
+   "parts": 9
+  },
+  {
+   "node": "Asset_T01_O_1",
+   "tag": "T01_O_1",
+   "type": "Tank",
+   "parts": 9
+  },
+  {
+   "node": "Asset_T06_O",
+   "tag": "T06_O",
+   "type": "Tank",
+   "parts": 6
+  },
+  {
+   "node": "Asset_T07_O",
+   "tag": "T07_O",
+   "type": "Tank",
+   "parts": 6
+  },
+  {
+   "node": "Asset_T08_O",
+   "tag": "T08_O",
+   "type": "Tank",
+   "parts": 6
+  },
+  {
+   "node": "Asset_T09_O",
+   "tag": "T09_O",
+   "type": "Tank",
+   "parts": 5
+  },
+  {
+   "node": "Asset_T09_O_015",
+   "tag": "T09_O_015",
+   "type": "Tank",
+   "parts": 9
+  },
+  {
+   "node": "Asset_T09_O_019",
+   "tag": "T09_O_019",
+   "type": "Tank",
+   "parts": 9
+  },
+  {
+   "node": "Asset_T10_O",
+   "tag": "T10_O",
+   "type": "Tank",
+   "parts": 5
+  },
+  {
+   "node": "Asset_T20_O",
+   "tag": "T20_O",
+   "type": "Tank",
+   "parts": 6
+  },
+  {
+   "node": "Asset_T24_O",
+   "tag": "T24_O",
+   "type": "Tank",
+   "parts": 2
+  },
+  {
+   "node": "Asset_T25shell_O",
+   "tag": "T25shell_O",
+   "type": "Tank",
+   "parts": 3
+  },
+  {
+   "node": "Asset_T26shell_O",
+   "tag": "T26shell_O",
+   "type": "Tank",
+   "parts": 3
+  },
+  {
+   "node": "Asset_Z_03_FoamTank",
+   "tag": "Z_03_FoamTank",
+   "type": "Vessel",
+   "parts": 1
+  },
+  {
+   "node": "Asset_Z_03_FoamTank_09_10",
+   "tag": "Z_03_FoamTank_09_10",
+   "type": "Vessel",
+   "parts": 1
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Style src="../USS/WorldAssetTag.uss" />
+    <ui:Button name="asset-tag" class="asset-tag">
+        <ui:Label name="tag-name" class="tag-name" picking-mode="Ignore" />
+        <ui:Label name="tag-level" class="tag-level" picking-mode="Ignore" />
+    </ui:Button>
+</ui:UXML>

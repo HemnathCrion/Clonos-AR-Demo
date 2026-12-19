@@ -1,0 +1,11 @@
+.bottom-bar { position: absolute; left: 8px; right: 8px; bottom: 8px; }
+.bottom-panel { padding: 6px 8px 8px 10px; margin-top: 6px; }
+.flow-strip { flex-direction: row; align-items: center; padding: 6px 10px; }
+.flow-strip .icon { color: rgb(255, 190, 60); }
+.flow-text { font-size: 11px; white-space: normal; flex-shrink: 1; }
+.instructions { position: absolute; left: 34px; right: 76px; top: 36%; align-items: stretch; padding: 12px; }
+.instructions .muted { -unity-text-align: middle-center; }
+.instruction-title { font-size: 14px; white-space: normal; -unity-text-align: middle-center; margin-bottom: 4px; }
+.settings { position: absolute; left: 24px; right: 24px; top: 70px; padding: 12px; background-color: var(--navy-solid); }
+.settings .labels-toggle { margin: 6px 0; }
+.settings .button { margin-top: 10px; }

@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Style src="../USS/TopBar.uss" />
+    <ui:VisualElement name="top-bar" class="top-bar" picking-mode="Ignore">
+        <ui:Button name="back-button" class="panel square-button"><c:ClonosIcon icon="back" /></ui:Button>
+        <ui:VisualElement name="title-bar" class="panel title-bar">
+            <c:ClonosIcon icon="tank" class="title-icon" />
+            <ui:VisualElement class="title-column">
+                <ui:Label text="Tank Terminal – AR View" class="title" />
+            <ui:VisualElement name="tracking-pill" class="pill scanning">
+                <ui:VisualElement class="dot" />
+                <ui:Label name="tracking-status" text="Scanning Surface" class="pill-text" />
+            </ui:VisualElement>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="settings-button" class="panel square-button"><c:ClonosIcon icon="gear" /></ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

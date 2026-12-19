@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Style src="../USS/VisualizationPanel.uss" />
+    <ui:VisualElement name="visualization-panel" class="panel bottom-panel">
+        <ui:VisualElement class="header">
+            <c:ClonosIcon icon="layers" class="header-icon" />
+            <ui:Label text="Visualization Mode" class="header-title" />
+            <ui:Toggle name="labels-toggle" text="Show Labels" value="true" class="labels-toggle" />
+            <ui:Button name="visualization-collapse" class="collapse"><c:ClonosIcon icon="up" name="visualization-chevron" /></ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement name="visualization-body" class="row">
+            <ui:Button name="normal-mode-button" class="mode-button"><c:ClonosIcon icon="cube" /><ui:Label text="Normal" class="mode-label" /></ui:Button>
+            <ui:Button name="blueprint-mode-button" class="mode-button"><c:ClonosIcon icon="blueprint" /><ui:Label text="Blueprint" class="mode-label" /></ui:Button>
+            <ui:Button name="xray-mode-button" class="mode-button"><c:ClonosIcon icon="xray" /><ui:Label text="X-Ray" class="mode-label" /></ui:Button>
+            <ui:Button name="tankflow-mode-button" class="mode-button"><c:ClonosIcon icon="flow" /><ui:Label text="Tank Flow" class="mode-label" /></ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

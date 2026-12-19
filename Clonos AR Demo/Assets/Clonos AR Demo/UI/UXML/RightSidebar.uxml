@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Style src="../USS/RightSidebar.uss" />
+    <ui:VisualElement name="sidebar" class="sidebar" picking-mode="Ignore">
+        <ui:Button name="mode-button" class="panel side-button"><c:ClonosIcon icon="layers" name="mode-icon" /><ui:Label name="mode-label" text="Mode" class="side-label" /></ui:Button>
+        <ui:Button name="rotate-button" class="panel side-button"><c:ClonosIcon icon="rotate" name="rotate-icon" /><ui:Label name="rotate-label" text="Rotate" class="side-label" /></ui:Button>
+        <ui:Button name="zoom-button" class="panel side-button"><c:ClonosIcon icon="zoom" name="zoom-icon" /><ui:Label name="zoom-label" text="Zoom" class="side-label" /></ui:Button>
+        <ui:Button name="interact-button" class="panel side-button"><c:ClonosIcon icon="target" name="interact-icon" /><ui:Label name="interact-label" text="Interact" class="side-label" /></ui:Button>
+        <ui:Button name="reset-button" class="panel side-button"><c:ClonosIcon icon="reset" name="reset-icon" /><ui:Label name="reset-label" text="Reset" class="side-label" /></ui:Button>
+        <ui:Button name="lock-button" class="panel side-button"><c:ClonosIcon icon="unlock" name="lock-icon" /><ui:Label name="lock-label" text="Lock" class="side-label" /></ui:Button>
+    </ui:VisualElement>
+    <ui:VisualElement name="reset-menu" class="panel reset-menu hidden">
+        <ui:Button name="reset-rotation-item" text="Reset rotation" class="button" />
+        <ui:Button name="reset-zoom-item" text="Reset zoom" class="button" />
+        <ui:Button name="reset-view-item" text="Reset view" class="button" />
+        <ui:Button name="reset-placement-item" text="Reset placement" class="button warning" />
+    </ui:VisualElement>
+</ui:UXML>

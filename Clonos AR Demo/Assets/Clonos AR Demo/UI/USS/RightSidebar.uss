@@ -1,0 +1,9 @@
+.sidebar { position: absolute; right: 8px; top: 64px; }
+.side-button { width: 56px; height: 52px; margin-bottom: 6px; align-items: center; justify-content: center; }
+.side-label { font-size: 10px; margin-top: 2px; }
+.side-button:active { background-color: var(--cyan-tint); }
+.side-button.active { border-color: var(--cyan); border-width: 2px; background-color: var(--cyan-tint); }
+.side-button.active .icon, .side-button.active .side-label { color: var(--cyan); }
+.side-button:disabled { opacity: 0.4; }
+.reset-menu { position: absolute; right: 70px; top: 296px; padding: 8px; width: 150px; background-color: var(--navy-solid); }
+.reset-menu .button { margin: 2px 0; }

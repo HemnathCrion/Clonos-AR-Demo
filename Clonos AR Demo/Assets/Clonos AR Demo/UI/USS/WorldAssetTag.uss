@@ -1,0 +1,5 @@
+.asset-tag { position: absolute; left: 0; top: 0; align-items: center; padding: 2px 7px; min-width: 44px; background-color: var(--navy);
+             border-width: 1px; border-color: var(--cyan-dim); border-radius: 6px; }
+.asset-tag.selected { border-color: var(--cyan); border-width: 2px; background-color: rgba(10, 90, 115, 0.95); }
+.tag-name { font-size: 10px; -unity-font-style: bold; }
+.tag-level { font-size: 10px; color: rgb(255, 196, 70); }

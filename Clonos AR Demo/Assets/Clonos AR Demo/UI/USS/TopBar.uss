@@ -1,0 +1,15 @@
+.top-bar { flex-direction: row; margin: 8px 8px 0 8px; }
+.square-button { width: 46px; height: 46px; align-items: center; justify-content: center; flex-shrink: 0; }
+.square-button:active { background-color: var(--cyan-tint); border-color: var(--cyan); }
+.title-bar { flex-grow: 1; flex-shrink: 1; flex-direction: row; align-items: center; margin: 0 6px; padding: 0 8px; height: 46px; }
+.title-column { flex-grow: 1; flex-shrink: 1; align-items: flex-start; }
+.title-icon { color: var(--cyan); margin-right: 8px; width: 24px; height: 24px; }
+.title { font-size: 14px; -unity-font-style: bold; }
+.pill { flex-direction: row; align-items: center; justify-content: center; border-radius: 10px; border-width: 1px; border-color: var(--cyan-dim);
+        padding: 1px 8px; }
+.pill-text { font-size: 10px; }
+.scanning .dot { background-color: var(--yellow); }
+.surface .dot, .placed .dot { background-color: var(--green); }
+.locked .dot { background-color: var(--cyan); }
+.lost .dot { background-color: var(--red); }
+.lost { border-color: var(--red); }

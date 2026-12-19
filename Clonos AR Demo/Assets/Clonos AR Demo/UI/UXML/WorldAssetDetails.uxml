@@ -1,0 +1,27 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Style src="../USS/WorldAssetDetails.uss" />
+    <ui:VisualElement name="connector" class="layer" picking-mode="Ignore" />
+    <ui:VisualElement name="asset-details-panel" class="panel details hidden">
+        <ui:VisualElement class="header">
+            <ui:Label name="asset-name" class="details-title" />
+            <ui:Button name="close-button" class="collapse"><c:ClonosIcon icon="close" /></ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement class="status-line">
+            <ui:VisualElement name="status-dot" class="dot" />
+            <ui:Label name="asset-status" class="status" />
+        </ui:VisualElement>
+        <ui:VisualElement name="id-row" class="info-row "><c:ClonosIcon icon="tag" class="row-icon" /><ui:Label name="id-key" text="Asset ID" class="row-key" /><ui:Label name="id-value" class="row-value" /></ui:VisualElement>
+        <ui:VisualElement name="tag-row" class="info-row "><c:ClonosIcon icon="target" class="row-icon" /><ui:Label name="tag-key" text="Tag Name" class="row-key" /><ui:Label name="tag-value" class="row-value" /></ui:VisualElement>
+        <ui:VisualElement name="level-row" class="info-row "><c:ClonosIcon icon="drop" class="row-icon" /><ui:Label name="level-key" text="Oil Level" class="row-key" /><ui:Label name="level-value" class="row-value" /></ui:VisualElement>
+        <ui:VisualElement name="temperature-row" class="info-row "><c:ClonosIcon icon="thermometer" class="row-icon" /><ui:Label name="temperature-key" text="Temperature" class="row-key" /><ui:Label name="temperature-value" class="row-value" /></ui:VisualElement>
+        <ui:VisualElement name="pressure-row" class="info-row "><c:ClonosIcon icon="gauge" class="row-icon" /><ui:Label name="pressure-key" text="Pressure" class="row-key" /><ui:Label name="pressure-value" class="row-value" /></ui:VisualElement>
+        <ui:VisualElement name="type-row" class="info-row extra hidden"><c:ClonosIcon icon="cube" class="row-icon" /><ui:Label name="type-key" text="Type" class="row-key" /><ui:Label name="type-value" class="row-value" /></ui:VisualElement>
+        <ui:VisualElement name="maintenance-row" class="info-row extra hidden"><c:ClonosIcon icon="gear" class="row-icon" /><ui:Label name="maintenance-key" text="Maintenance" class="row-key" /><ui:Label name="maintenance-value" class="row-value" /></ui:VisualElement>
+        <ui:Label name="data-source" class="data-source" />
+        <ui:VisualElement class="row">
+            <ui:Button name="details-button" text="View Details" class="button primary" />
+            <ui:Button name="details-close-button" text="Close" class="button" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

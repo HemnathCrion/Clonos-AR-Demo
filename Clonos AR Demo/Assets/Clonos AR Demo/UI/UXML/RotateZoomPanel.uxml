@@ -1,0 +1,25 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Style src="../USS/RotateZoomPanel.uss" />
+    <ui:VisualElement name="rotate-zoom-panel" class="panel bottom-panel hidden">
+        <ui:VisualElement class="header">
+            <c:ClonosIcon icon="rotate" class="header-icon" />
+            <ui:Label text="Rotate &amp; Zoom" class="header-title" />
+            <ui:VisualElement class="segmented">
+                <ui:Button name="rotate-tab" text="Rotate" class="segment active" />
+                <ui:Button name="zoom-tab" text="Zoom" class="segment" />
+            </ui:VisualElement>
+            <ui:Button name="rotate-zoom-collapse" class="collapse"><c:ClonosIcon icon="up" name="rotate-zoom-chevron" /></ui:Button>
+        </ui:VisualElement>
+        <ui:VisualElement name="rotate-zoom-body" class="row controls">
+            <ui:Button name="step-down-button" class="button round"><c:ClonosIcon icon="ccw" name="step-down-icon" /></ui:Button>
+            <ui:VisualElement class="slider-column">
+                <ui:Slider name="value-slider" low-value="0" high-value="360" class="value-slider" />
+                <ui:Label name="value-label" text="0°" class="value-label" />
+            </ui:VisualElement>
+            <ui:Button name="step-up-button" class="button round"><c:ClonosIcon icon="cw" name="step-up-icon" /></ui:Button>
+            <ui:VisualElement class="divider" />
+            <ui:Button name="value-reset-button" class="button reset-value"><c:ClonosIcon icon="reset" /><ui:Label text="Reset" /></ui:Button>
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

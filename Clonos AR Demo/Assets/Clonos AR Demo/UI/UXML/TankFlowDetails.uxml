@@ -1,0 +1,8 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:c="Clonos.UI">
+    <ui:Style src="../USS/GlobalTheme.uss" />
+    <ui:Style src="../USS/BottomBar.uss" />
+    <ui:VisualElement name="tank-flow-details" class="panel flow-strip hidden" picking-mode="Ignore">
+        <c:ClonosIcon icon="drop" class="header-icon" />
+        <ui:Label name="tank-flow-summary" class="flow-text" picking-mode="Ignore" />
+    </ui:VisualElement>
+</ui:UXML>
