@@ -2,6 +2,9 @@
     <ui:Style src="../USS/GlobalTheme.uss" />
     <ui:Style src="../USS/BottomBar.uss" />
     <ui:VisualElement name="placement-instructions" class="panel instructions" picking-mode="Ignore">
+        <ui:VisualElement name="brand" class="brand brand-large" picking-mode="Ignore">
+            <ui:VisualElement class="brand-logo" picking-mode="Ignore" />
+        </ui:VisualElement>
         <ui:Label name="instruction-title" text="Scan a tabletop to place the model" class="instruction-title" picking-mode="Ignore" />
         <ui:Label name="instruction-hint" text="Move your device slowly over a table or desk. The floor is not used." class="muted" picking-mode="Ignore" />
     </ui:VisualElement>

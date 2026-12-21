@@ -4,6 +4,9 @@
     <ui:VisualElement name="top-bar" class="top-bar" picking-mode="Ignore">
         <ui:Button name="back-button" class="panel square-button"><c:ClonosIcon icon="back" /></ui:Button>
         <ui:VisualElement name="title-bar" class="panel title-bar">
+            <ui:VisualElement name="brand" class="brand" picking-mode="Ignore">
+                <ui:VisualElement class="brand-logo" picking-mode="Ignore" />
+            </ui:VisualElement>
             <c:ClonosIcon icon="tank" class="title-icon" />
             <ui:VisualElement class="title-column">
                 <ui:Label text="Tank Terminal – AR View" class="title" />
